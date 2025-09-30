@@ -1,0 +1,22 @@
+{
+  "name": "taxi_rush",
+  "version": "1.0.0",
+  "description": "Game suitable for Gamers J.K.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BluePhoenix01/Taxi-Rush.git"
+  },
+  "author": "BluePhoenix01",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BluePhoenix01/Taxi-Rush/issues"
+  },
+  "homepage": "https://github.com/BluePhoenix01/Taxi-Rush#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
